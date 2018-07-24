@@ -1,1 +1,1 @@
-First of all, welcome to this [Wiki](https://github.com/MIMBCD-UI/dataset-counters/wiki).
+First of all, welcome to this [Wiki](https://github.com/MIMBCD-UI/dataset-counters/wiki). This sample consists in getting a [dataset](https://github.com/MIMBCD-UI/dataset-samples/tree/master/counters) folder, counting the total number of `time` summing the `time` of all files.
